@@ -1,0 +1,96 @@
+/* Admin screens share the participant view's SUIT, blue, and slate tokens. */
+.admin-app {font-size:16px;line-height:1.6}
+.admin-sidebar {display:flex;flex-direction:column;gap:4px}
+.admin-sidebar h2 {margin:4px 12px 12px;font-size:18px}
+.admin-sidebar nav {display:grid;gap:4px}
+.admin-menu-group {border-top:1px solid var(--line);padding-top:18px;margin-top:18px}
+.admin-menu-group h3 {font-size:13px;letter-spacing:.035em;margin:0 12px 7px;color:var(--muted)}
+.admin-sidebar .admin-menu-group button {padding:11px 13px;min-height:44px}
+.admin-selected {border-color:var(--line)}
+.admin-selected small,.admin-selected span {font-size:13px}
+.admin-selected strong {font-size:15px;color:var(--ink)}
+.admin-heading p,.admin-section-heading>span,.admin-detail-brief dt {font-size:14px}
+.admin-main .panel {padding:clamp(22px,2.2vw,32px)}
+.admin-main .panel h2 {font-size:21px;line-height:1.35}
+.admin-main .panel h3 {font-size:17px;line-height:1.45}
+.admin-main .panel p {margin-block:10px 16px}
+.admin-main .panel .fineprint {font-size:14px}
+.admin-main label,.admin-main legend {color:#40546e;font-size:14px}
+.admin-main .form-grid label,.admin-main .question-edit label {font-size:14px}
+.admin-main .form-grid,.admin-main .copy-form {row-gap:16px}
+.admin-main textarea {min-height:100px;resize:vertical}
+.admin-main .form-actions {margin-top:22px}
+.admin-main .form-actions button {min-width:112px}
+.admin-main .admin-back {display:inline-flex;align-items:center;margin-bottom:18px}
+.admin-main .admin-shortcuts button {font-size:14px}
+.roster-actions {display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin:16px 0 22px}
+.roster-actions a,.download-link {font-weight:700;color:var(--accent-strong);text-underline-offset:.2em}
+.roster-actions a:hover,.download-link:hover {color:#12469f}
+.copy-form {display:grid;gap:18px}
+.copy-form label,.report-view label {display:grid;gap:8px}
+.copy-form textarea {min-height:118px}
+.copy-form button {justify-self:start}
+.copy-preview,.person-editor {background:var(--surface-subtle);border:1px solid var(--line);border-radius:12px;padding:20px}
+.copy-preview p,.source-answer p {white-space:pre-wrap;overflow-wrap:anywhere}
+.person-editor,.admin-main form[aria-label="개인 코드 재발급"] {margin:22px 0 4px;box-shadow:0 8px 28px #1e33500a}
+.admin-main form[aria-label="개인 코드 재발급"] {background:var(--surface-subtle);border:1px solid var(--line);border-radius:12px;padding:20px}
+.admin-main form[aria-label="개인 코드 재발급"] h3,.admin-main form[aria-label="개인 코드 재발급"] p {grid-column:1/-1}
+.admin-main .code-box {border:1px solid #c9dcfa}
+.admin-main .code-box button+button {margin-left:8px}
+.admin-main .code-box code {font-size:18px;font-weight:750;letter-spacing:.04em}
+
+/* Status chips use one shape and semantic tones. */
+.fixture-badge,.survey-state,.roster-status,.status-pill,.answer-state,.report-state {display:inline-flex;align-items:center;min-height:27px;padding:4px 10px;border:1px solid transparent;border-radius:999px;font-size:12px;font-weight:700;line-height:1.35;white-space:nowrap}
+.fixture-badge,.status-pill {background:#fff4dc;border-color:#f1ddac;color:#795718}
+.survey-state,.roster-status,.answer-state,.report-state {background:#eef2f7;color:#465a73}
+.survey-state.live,.roster-status.submitted,.report-state.success {background:#e8f6ef;color:#176345}
+.roster-status.writing {background:#fff4dc;color:#795718}
+.report-state.pending {background:#eef2f7;color:#465a73}
+.roster-status+small,.source-answer small {display:block;color:var(--muted);margin-top:5px;font-size:13px}
+
+/* Long answers wrap; dense datasets may scroll within their tables. */
+.admin-app .table-wrap {overflow-x:auto;margin-top:12px;border:1px solid #e7ecf2;border-radius:12px}
+.admin-app table {min-width:max-content}
+.admin-app .training-table {min-width:100%}
+.admin-app th,.admin-app td {padding:14px 16px}
+.admin-app thead {background:#f7f9fc}
+.admin-app tbody tr:last-child>td,.admin-app tbody tr:last-child>th {border-bottom:0}
+.admin-app .training-table td:first-child,.admin-app .training-table td small {white-space:normal}
+.admin-app .training-table td small {font-size:13px;color:var(--muted)}
+.admin-app .training-table td:nth-last-child(2) strong,.admin-app .report-view td:not(:first-child) {font-variant-numeric:tabular-nums}
+.admin-app .table-link {padding:4px 0;border:0;background:none;color:var(--accent-strong);font-size:14px;text-align:left;min-height:36px}
+.admin-app .table-link:hover:not(:disabled) {background:none;border-color:transparent;color:#12469f;text-decoration:underline}
+.admin-app .training-table progress {margin:10px 0}
+.admin-app td.cell-error {background:var(--danger-soft);color:#8c221b;font-weight:700;border:0;border-bottom:1px solid #e5eaf0;border-radius:0;padding:14px 16px}
+.admin-app .metric-row small {font-size:13px}
+.admin-app .metric-row strong {font-variant-numeric:tabular-nums}
+
+/* Reports share the same colors, text scale, and spacing. */
+.report-view {display:grid;gap:20px;min-width:0}
+.report-view .panel {margin:0;min-width:0}
+.report-kpis {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:20px 0;gap:10px}
+.report-kpis>div {padding:16px;background:var(--surface-subtle);border:1px solid #e7ecf2;border-radius:10px}
+.report-kpis strong,.report-kpis small {display:block}
+.report-kpis strong {font-size:22px;line-height:1.35;font-variant-numeric:tabular-nums}
+.report-kpis small {font-size:13px;color:var(--muted)}
+.report-view .distribution ul {padding:0}
+.report-view .distribution li {display:grid;grid-template-columns:minmax(0,1fr) minmax(3rem,35%) auto;gap:10px;align-items:center;max-width:none}
+.report-view progress {accent-color:var(--accent)}
+.report-view .distribution progress {width:100%;height:7px}
+.word-counts {display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
+.word-counts li {padding:6px 10px;background:var(--surface-subtle);border-radius:8px;overflow-wrap:anywhere;font-size:14px}
+.report-view blockquote {margin:16px 0;padding:12px 18px;border-left:3px solid var(--accent);background:var(--surface-subtle)}
+.report-view dl>div {padding:8px 0;border-bottom:1px solid #e5eaf1}
+.report-view dd {margin:0}
+.source-answer {border:1px solid #e3e9f1;border-radius:10px;padding:16px;margin:12px 0;background:var(--surface-subtle)}
+.report-view .source-answer strong,.report-view .source-answer p {font-size:15px}
+.report-view .report-sections button {font-size:14px}
+.report-view .report-sections button.on {border-color:#adc7f5;background:var(--accent-soft);color:var(--accent-strong)}
+
+.empty-state {padding:24px;border:1px dashed var(--line);border-radius:12px;background:var(--surface-subtle);color:var(--muted);font-size:15px;line-height:1.6}
+.admin-main .panel .empty-state {margin:18px 0}
+.admin-main .panel .error {color:#8c221b;background:var(--danger-soft);border-color:#f0c1b8}
+
+@media(max-width:1050px){.report-kpis {grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:850px){.admin-layout .admin-sidebar {display:block;position:static;width:auto}.admin-sidebar nav {display:flex;flex-wrap:wrap}.admin-sidebar .admin-menu-group h3 {flex-basis:100%}.admin-sidebar .admin-selected {margin:12px 0}}
+@media(max-width:760px){.admin-main .panel {padding:20px}.admin-sidebar nav button {width:auto}.admin-menu-group {margin-top:12px;padding-top:12px}}

@@ -1,0 +1,43 @@
+# Credentials and local runtime data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+auth.json
+credentials.json
+.data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.wal
+*.shm
+
+# Reinstallable dependencies, builds, and test artifacts
+node_modules/
+dist/
+build/
+coverage/
+test-results/
+playwright-report/
+*.log
+*.tsbuildinfo
+.cache/
+scratch/
+.scratch/
+tmp/
+
+# Local tools and hosting state
+.openai/
+.wrangler/
+.vercel/
+.netlify/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
